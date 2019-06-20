@@ -1,1 +1,0 @@
-[Correction du bug de frappe](https://github.com/Hinato15/Projet-8-DAF/commit/38ebea9d890812c94a6e59de282e428f13a6c959)
