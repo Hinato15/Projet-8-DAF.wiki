@@ -13,9 +13,12 @@ Ma solution fut de simplement corriger l'erreur de syntaxe.
 
 * Le deuxième introduit un conflit éventuel entre deux IDs identiques.
 
-L'erreur se situer dans le fichier `store.js`, il n'y avait aucune vérification de faite à la génération d'un nouvelle ID
-Se qui aurai eu pour conséquence la possibilité que deux (ou plusieurs) IDs soit identiques.
+L'erreur se situer dans le fichier `store.js`, il n'y avait aucune vérification de faite à la génération d'un nouvelle ID,
+ce qui a pour conséquence la possibilité que deux (ou plusieurs) IDs soit identiques.
 
-Ma solution consiste à vérifier si un id existe déjà 
+Ma solution consiste à supprimer la génération aléatoire d'Id, ce qui résout le problème que deux IDs se retrouve identique.
+A la place j'utilise la longueur du tableau `todos` ce qui représente trois avantages:
 
-![erreur id](https://user-images.githubusercontent.com/22304958/59882592-e95a9400-93b2-11e9-8244-712c558b00e1.PNG)
+* 
+
+![erreur id](https://user-images.githubusercontent.com/22304958/59884556-01351680-93b9-11e9-9ed0-56d820d08351.PNG)
