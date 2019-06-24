@@ -10,7 +10,7 @@ On voit très clairement que l'application concurrente est beaucoup plus lourde 
 
 ## Diagramme de chargement des fichiers JavaScript
 
-![vitesse des fichiers js](https://user-images.githubusercontent.com/22304958/60010210-96fdc980-9677-11e9-9c3f-6efad02d0536.PNG)
+![vitesse des fichiers js 2](https://user-images.githubusercontent.com/22304958/60038381-76a03000-96b4-11e9-815a-7309b2aa62a3.PNG)
 
 Sur ce graphique on constate que le temps de chargement des fichiers JavaScript de notre application ne met que quelques millisecondes à charger.
 
