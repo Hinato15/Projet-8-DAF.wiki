@@ -2,6 +2,8 @@
 
 Dans le projet il y avait deux bugs à corriger et voici ma proposition pour leurs résolutions.
 
+***
+
 * Le premier est une faute de frappe.
 
 L'erreur se situer dans le fichier `controller.js`, il était écrit `adddItem` au lieu de `addItem`.
@@ -10,15 +12,50 @@ Ma solution fut de simplement corriger l'erreur de syntaxe.
 
 ![faute de frappe](https://user-images.githubusercontent.com/22304958/59882212-e612d880-93b1-11e9-8441-f545c6a1d90c.PNG)
 
+***
 
 * Le deuxième introduit un conflit éventuel entre deux IDs identiques.
 
 L'erreur se situer dans le fichier `store.js`, il n'y avait aucune vérification de faite à la génération d'un nouvelle ID,
 ce qui a pour conséquence la possibilité que deux (ou plusieurs) IDs soit identiques.
 
-Ma solution consiste à supprimer la génération aléatoire d'Id, ce qui résout le problème que deux IDs se retrouve identique.
-A la place j'utilise la longueur du tableau `todos` ce qui représente trois avantages:
+***
 
-* 
+* Un troisième bug était présent dans le code lorsqu'un nouveau todo était créé.
 
-![erreur id](https://user-images.githubusercontent.com/22304958/59884556-01351680-93b9-11e9-9ed0-56d820d08351.PNG)
+L'erreur se situer dans le fichier `index.css`, les couleurs utilisés pour l'affichage du cercle à gauche des nouveaux todos et de l'icône qui indique leurs validations ne s'afficher pas.
+
+Ma solution fut de remplacer les couleurs utilisées ( syntaxe hexadécimal ) par des couleurs simples et fonctionnelles.
+
+![bug de couleur toggle](https://user-images.githubusercontent.com/22304958/60001995-12f01580-9668-11e9-9e73-4e3c8e3e1e31.PNG)
+
+***
+
+# Optimisations
+
+Il était aussi possible d'optimiser certaines parties du code pour rendre le plus compréhensible et ainsi rendre l'application plus performante.
+
+***
+
+* La même boucle `for` était utilisée dans le fichier `store.js` pour parcourir deux conditions.
+
+J'ai donc supprimé l'une d'entre elles, une seule suffit pour les deux traitements. Cela améliore la performance car l'on ne rentre plus que dans une seule boucle au lieu de deux.
+
+![Boucle modifier 1](https://user-images.githubusercontent.com/22304958/60002954-fa80fa80-9669-11e9-90a6-88f2f798b7ce.PNG)
+
+***
+
+* Un `console.log` indiquant qu'un todo était supprimé dans le fichier `controller.js`.
+
+J'ai simplement supprimé la partie du code servant au traitement.
+
+![suppression d'un console log](https://user-images.githubusercontent.com/22304958/60003687-80517580-966b-11e9-88a7-f087d2dc86e5.PNG)
+
+***
+
+* La fonction `getFile` dans le fichier `learn.js` était appelé une seule fois pour récupérer un fichier n'existant pas, cela générer une erreur `404`.
+
+J'ai donc supprimé l'appel à la fonction ainsi que la fonction en elle-même.
+
+![suppression de getFile](https://user-images.githubusercontent.com/22304958/60004046-2bfac580-966c-11e9-8546-c09ba80db9ee.PNG)
+
