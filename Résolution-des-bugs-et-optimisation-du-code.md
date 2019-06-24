@@ -1,6 +1,6 @@
 # Résolution des bugs
 
-Dans le projet il y avait deux bugs à corriger et voici ma proposition pour leurs résolutions.
+Dans le projet il y avait deux bugs à corriger et voici ma proposition pour leur résolution.
 
 ***
 
