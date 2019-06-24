@@ -59,3 +59,10 @@ J'ai donc supprimé l'appel à la fonction ainsi que la fonction en elle-même.
 
 ![suppression de getFile](https://user-images.githubusercontent.com/22304958/60004046-2bfac580-966c-11e9-8546-c09ba80db9ee.PNG)
 
+***
+
+* Une boucle `for` dans le fichier `template.js` n'était pas défini de la meilleure manière.
+
+J'ai défini la variable `i` dans la boucle et utilisé directement `data.length` au lieu de le faire passer par la variable `l`.
+
+![boucle améliorée](https://user-images.githubusercontent.com/22304958/60020156-b9034600-968f-11e9-84c1-adddf0a005ae.PNG)
