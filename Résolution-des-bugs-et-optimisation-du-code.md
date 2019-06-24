@@ -23,7 +23,7 @@ ce qui a pour conséquence la possibilité que deux (ou plusieurs) IDs soit iden
 
 * Un troisième bug était présent dans le code lorsqu'un nouveau todo était créé.
 
-L'erreur se situait dans le fichier `index.css`, les couleurs utilisés pour l'affichage du cercle à gauche des nouveaux todos et de l'icône qui indique leurs validations ne s'afficher pas.
+L'erreur se situait dans le fichier `index.css`, les couleurs utilisées pour l'affichage du cercle à gauche des nouveaux todos et de l'icône qui indique leurs validations ne s'affichaient pas.
 
 Ma solution fut de remplacer les couleurs utilisées ( syntaxe hexadécimal ) par des couleurs simples et fonctionnelles.
 
@@ -33,7 +33,7 @@ Ma solution fut de remplacer les couleurs utilisées ( syntaxe hexadécimal ) pa
 
 # Optimisations
 
-Il était aussi possible d'optimiser certaines parties du code pour rendre le plus compréhensible et ainsi rendre l'application plus performante.
+Il était aussi possible d'optimiser certaines parties du code pour ainsi rendre l'application plus performante.
 
 ***
 
@@ -53,7 +53,7 @@ J'ai simplement supprimé la partie du code servant au traitement.
 
 ***
 
-* La fonction `getFile` dans le fichier `learn.js` était appelé une seule fois pour récupérer un fichier n'existant pas, cela générait une erreur `404`.
+* La fonction `getFile` dans le fichier `learn.js` était appelée une seule fois pour récupérer un fichier n'existant pas, cela générait une erreur `404`.
 
 J'ai donc supprimé l'appel à la fonction ainsi que la fonction en elle-même.
 
@@ -61,7 +61,7 @@ J'ai donc supprimé l'appel à la fonction ainsi que la fonction en elle-même.
 
 ***
 
-* Une boucle `for` dans le fichier `template.js` n'était pas défini de la meilleure manière.
+* Une boucle `for` dans le fichier `template.js` n'était pas définie de la meilleure manière.
 
 J'ai défini la variable `i` dans la boucle et utilisé directement `data.length` au lieu de le faire passer par la variable `l`.
 
