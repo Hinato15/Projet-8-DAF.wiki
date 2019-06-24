@@ -1,25 +1,51 @@
-## Comparaison de note application avec celle d'un concurrent [todolistme](http://todolistme.net/).
+# Comparaison de notre application avec celle d'un concurrent [todolistme](http://todolistme.net/).
 
 Les graphiques et les commentaires suivants comparent les performances des deux applications.
 
-### Diagramme de poids des fichiers
+## Diagramme de poids des fichiers
 
 ![Poids des fichiers image](https://user-images.githubusercontent.com/22304958/59869704-44c95980-9394-11e9-87c3-1f056e55a340.PNG)
 
 On voit très clairement que l'application concurrente est beaucoup plus lourde que la nôtre mais elle est aussi plus riche en fonctionnalités.
 
-***
-
-### Diagramme de chargement des fichiers JavaScript
+## Diagramme de chargement des fichiers JavaScript
 
 ![vitesse des fichiers js](https://user-images.githubusercontent.com/22304958/60010210-96fdc980-9677-11e9-9c3f-6efad02d0536.PNG)
 
 Sur ce graphique on constate que le temps de chargement des fichiers JavaScript de notre application ne met que quelques millisecondes à charger.
 
-***
-
-### Diagramme des différentes étapes de chargement
+## Diagramme des différentes étapes de chargement
 
 ![temps de chargement](https://user-images.githubusercontent.com/22304958/60010782-c9f48d00-9678-11e9-9859-06efb56070dd.PNG)
 
-Sur celui-ci on voit clairement que notre application est plus légère ( 11 requêtes contre 112 ) et quel le temps de chargement complet est environ 4 fois plus rapide que le concurrent. 
+Sur celui-ci on voit clairement que notre application est plus légère (11 requêtes contre 112) et que le temps de chargement complet est environ 4 fois plus rapide que le concurrent. 
+
+## Rapport de performance de google
+
+* Notre application (mise en ligne pour les besoins du test).
+
+![Projet en ligne](https://user-images.githubusercontent.com/22304958/60015277-5d32c000-9683-11e9-9333-bd4f918a6d70.PNG)
+
+***
+
+* L'application concurrente. 
+
+![Projet concurrent](https://user-images.githubusercontent.com/22304958/60015276-5c9a2980-9683-11e9-99b0-4f9706b405da.PNG)
+
+Si l'on compare les résultats obtenus grâce à l'outil de test de performance de google, on constate que l'application concurrente prend 23 fois plus de temps à se charger que la nôtre. 
+
+Cela est notamment dû à une erreur `404` et aux différentes `requêtes` qui renvoie une `erreur`.
+
+## Rapport de performance GTmetrix
+
+* Notre application (mise en ligne pour les besoins du test).
+
+![GTmetrix Notre application](https://user-images.githubusercontent.com/22304958/60017388-e8fb1b00-9688-11e9-87e0-eafd68c8fbb6.PNG)
+
+***
+
+* L'application concurrente. 
+
+![GTmetrix todolistme](https://user-images.githubusercontent.com/22304958/60017390-e8fb1b00-9688-11e9-92fd-a0e17642db61.PNG)
+
+Voici un autre test effectué cette fois-ci avec [GTmetrix](https://gtmetrix.com/).
