@@ -6,7 +6,7 @@ Dans le projet il y avait deux bugs à corriger et voici ma proposition pour leu
 
 * Le premier est une faute de frappe.
 
-L'erreur se situer dans le fichier `controller.js`, il était écrit `adddItem` au lieu de `addItem`.
+L'erreur se situait dans le fichier `controller.js`, il était écrit `adddItem` au lieu de `addItem`.
 
 Ma solution fut de simplement corriger l'erreur de syntaxe.
 
@@ -16,14 +16,14 @@ Ma solution fut de simplement corriger l'erreur de syntaxe.
 
 * Le deuxième introduit un conflit éventuel entre deux IDs identiques.
 
-L'erreur se situer dans le fichier `store.js`, il n'y avait aucune vérification de faite à la génération d'un nouvelle ID,
+L'erreur se situait dans le fichier `store.js`, il n'y avait aucune vérification de faite à la génération d'un nouvelle ID,
 ce qui a pour conséquence la possibilité que deux (ou plusieurs) IDs soit identiques.
 
 ***
 
 * Un troisième bug était présent dans le code lorsqu'un nouveau todo était créé.
 
-L'erreur se situer dans le fichier `index.css`, les couleurs utilisés pour l'affichage du cercle à gauche des nouveaux todos et de l'icône qui indique leurs validations ne s'afficher pas.
+L'erreur se situait dans le fichier `index.css`, les couleurs utilisés pour l'affichage du cercle à gauche des nouveaux todos et de l'icône qui indique leurs validations ne s'afficher pas.
 
 Ma solution fut de remplacer les couleurs utilisées ( syntaxe hexadécimal ) par des couleurs simples et fonctionnelles.
 
@@ -53,7 +53,7 @@ J'ai simplement supprimé la partie du code servant au traitement.
 
 ***
 
-* La fonction `getFile` dans le fichier `learn.js` était appelé une seule fois pour récupérer un fichier n'existant pas, cela générer une erreur `404`.
+* La fonction `getFile` dans le fichier `learn.js` était appelé une seule fois pour récupérer un fichier n'existant pas, cela générait une erreur `404`.
 
 J'ai donc supprimé l'appel à la fonction ainsi que la fonction en elle-même.
 
