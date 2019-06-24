@@ -22,4 +22,4 @@ Sur ce graphique on constate que le temps de chargement des fichiers JavaScript 
 
 ![temps de chargement](https://user-images.githubusercontent.com/22304958/60010782-c9f48d00-9678-11e9-9859-06efb56070dd.PNG)
 
-Sur celui-ci on voit clairement que notre application est plus légère ( 11 requêtes contre 112 ) et quel se charge complètement environ 4 fois plus vite. 
+Sur celui-ci on voit clairement que notre application est plus légère ( 11 requêtes contre 112 ) et quel le temps de chargement complet est environ 4 fois plus rapide que le concurrent. 
