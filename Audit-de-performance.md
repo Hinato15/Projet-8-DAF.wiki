@@ -62,5 +62,5 @@ Voici un autre test effectué cette fois-ci avec [GTmetrix](https://gtmetrix.com
 | Créer une catégorie | `Non` | Oui | `Todolistme` permet de classer les listes dans des catégories |
 | Fonctionnalité d'impression des todos | `Non` | Oui | `Todolistme` propose un bouton d'impression |
 | Création d'un compte | `Non` | Oui | Il est possible de créer un compte sur `Todolistme` pour conserver les todos   |
-| Séparation des todos complété de ceux en cours | `Non` | Oui | `Notre application` se contente de changer le style du todo complétée tandis que `Todolistme` le déplace dans un espace dédié |
+| Séparation des todos complétés de ceux en cours | `Non` | Oui | `Notre application` se contente de changer le style du todo complétée tandis que `Todolistme` le déplace dans un espace dédié |
 | Sécurité du site | `Inconnu` | `Non` | Pas de https pour `Todolistme` |
