@@ -16,8 +16,11 @@ Ma solution fut de simplement corriger l'erreur de syntaxe.
 
 * Le deuxième introduit un conflit éventuel entre deux IDs identiques.
 
-L'erreur se situait dans le fichier `store.js`, il n'y avait aucune vérification de faite à la génération d'un nouvelle ID,
-ce qui a pour conséquence la possibilité que deux (ou plusieurs) IDs soit identiques.
+L'erreur se situait dans le fichier `store.js`, il n'y avait aucune vérification de faite à la génération d'un nouvelle ID, ce qui a pour conséquence la possibilité que deux (ou plusieurs) IDs soit identiques.
+
+J'ai donc mis en place une vérification pour que deux `todos` ne se retrouvent pas avec le même id.
+
+![conflit id](https://user-images.githubusercontent.com/22304958/60094219-bb2ada80-974b-11e9-8c6a-07e699498680.PNG)
 
 ***
 
@@ -28,8 +31,6 @@ L'erreur se situait dans le fichier `index.css`, les couleurs utilisées pour l'
 Ma solution fut de remplacer les couleurs utilisées ( syntaxe hexadécimal ) par des couleurs simples et fonctionnelles.
 
 ![bug de couleur toggle](https://user-images.githubusercontent.com/22304958/60001995-12f01580-9668-11e9-9e73-4e3c8e3e1e31.PNG)
-
-***
 
 # Optimisations
 
@@ -66,3 +67,13 @@ J'ai donc supprimé l'appel à la fonction ainsi que la fonction en elle-même.
 J'ai défini la variable `i` dans la boucle et utilisé directement `data.length` au lieu de le faire passer par la variable `l`.
 
 ![boucle améliorée](https://user-images.githubusercontent.com/22304958/60020156-b9034600-968f-11e9-84c1-adddf0a005ae.PNG)
+
+***
+
+* L'application ne posséder pas de `favicon` ce qui générait une erreur `404`.
+
+Je lui en ai donc ajouté un que j'ai préalablement dessiné.
+
+![favicon](https://user-images.githubusercontent.com/22304958/60093889-d9440b00-974a-11e9-9d5e-f2e35178dcd2.PNG)
+
+***
