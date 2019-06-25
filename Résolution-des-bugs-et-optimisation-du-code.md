@@ -16,7 +16,7 @@ Ma solution fut de simplement corriger l'erreur de syntaxe.
 
 * Le deuxième introduit un conflit éventuel entre deux IDs identiques.
 
-L'erreur se situait dans le fichier `store.js`, il n'y avait aucune vérification de faite à la génération d'un nouvelle ID, ce qui a pour conséquence la possibilité que deux (ou plusieurs) IDs soit identiques.
+L'erreur se situait dans le fichier `store.js`, il n'y avait aucune vérification lors de la génération d'un nouvel ID, ce qui a pour conséquence la possibilité que deux (ou plusieurs) IDs soit identiques.
 
 J'ai donc mis en place une vérification pour que deux `todos` ne se retrouvent pas avec le même id.
 
