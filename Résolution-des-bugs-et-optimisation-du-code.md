@@ -70,7 +70,7 @@ J'ai défini la variable `i` dans la boucle et utilisé directement `data.length
 
 ***
 
-* L'application ne posséder pas de `favicon` ce qui générait une erreur `404`.
+* L'application ne possédait pas de `favicon` ce qui générait une erreur `404`.
 
 Je lui en ai donc ajouté un que j'ai préalablement dessiné.
 
