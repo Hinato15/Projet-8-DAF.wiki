@@ -48,4 +48,19 @@ Cela est notamment dû à une erreur `404` et aux différentes `requêtes` qui r
 
 ![GTmetrix todolistme](https://user-images.githubusercontent.com/22304958/60017390-e8fb1b00-9688-11e9-92fd-a0e17642db61.PNG)
 
-Voici un autre test effectué cette fois-ci avec [GTmetrix](https://gtmetrix.com/).
+Voici un autre test effectué cette fois-ci avec [GTmetrix](https://gtmetrix.com/), qui nous confirme les résultats obtenus précédemment.
+
+## Comparatif des fonctionnalités
+
+| Fonctionnalité  | Notre Application | Todolistme | Conclusion |
+| --------------- | --------- | ----------------- | ---------- |
+| Ajouter, modifier et supprimer des todos | Oui  | Oui |   |
+| Supprimer tous les todos en une seule fois  | Oui | `Non`| Seule `notre application` propose cette fonctionnalité |
+| Confirmer un todo  | Oui | Oui |  |
+| Trier les todos dans un ordre choisi  | `Non` | Oui | `Todolistme` permets par exemple de trier les todos par ordre alphabétique |
+| Créer une liste | `Non` | Oui | `Todolistme` permet de classer les todos dans des listes |
+| Créer une catégorie | `Non` | Oui | `Todolistme` permet de classer les listes dans des catégories |
+| Fonctionnalité d'impression des todos | `Non` | Oui | `Todolistme` propose un bouton d'impression |
+| Création d'un compte | `Non` | Oui | Il est possible de créer un compte sur `Todolistme` pour conserver les todos   |
+| Séparation des todos complété de ceux en cours | `Non` | Oui | `Notre application` se contente de changer le style du todo complétée tandis que `Todolistme` le déplace dans un espace dédié |
+| Sécurité du site | `Inconnu` | `Non` | Pas de https pour `Todolistme` |
