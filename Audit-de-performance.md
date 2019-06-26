@@ -12,7 +12,8 @@ On voit très clairement que l'application concurrente est beaucoup plus lourde 
 
 ![vitesse des fichiers js 2](https://user-images.githubusercontent.com/22304958/60038381-76a03000-96b4-11e9-815a-7309b2aa62a3.PNG)
 
-Sur ce graphique on constate que le temps de chargement des fichiers JavaScript de `notre application` ne met que quelques millisecondes à charger.
+Sur ce graphique on constate que le temps de chargement des fichiers JavaScript de 
+`notre application` ne met que quelques millisecondes à charger.
 
 ## Diagramme des différentes étapes de chargement
 
@@ -71,6 +72,6 @@ Voici un autre test effectué cette fois-ci avec [GTmetrix](https://gtmetrix.com
 
 En nous appuyant sur les résultats obtenus plus haut on constate que `notre application` est beaucoup plus rapide, mais que `Todolistme` possède plus de fonctionnalités.
 
-Pour commencer il nous faudrait la mettre en ligne avec les bugs corrigés et les optimisations apportées.
+Pour commencer il nous faudrait mettre en ligne `notre application` avec les bugs corrigés et les optimisations apportées.
 
-Tout en gardant l'aspect visuel d'origine ainsi que sa réactivité, implémenter les fonctions de création de compte utilisateur, de liste et de catégorie seront un bon début pour concurrencer `Todolistme`.
+Tout en gardant l'aspect visuel ainsi que sa réactivité, implémenter les fonctions de création de compte utilisateur, de liste et de catégorie seront un bon début pour concurrencer `Todolistme`.
