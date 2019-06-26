@@ -1,4 +1,4 @@
-# Comparaison de `notre application` avec celle d'un concurrent [todolistme](http://todolistme.net/).
+# Comparaison de notre application avec celle d'un concurrent [todolistme](http://todolistme.net/).
 
 Les graphiques et les commentaires suivants comparent les performances des deux applications.
 
@@ -69,8 +69,8 @@ Voici un autre test effectué cette fois-ci avec [GTmetrix](https://gtmetrix.com
 
 ## Conclusion
 
-En nous appuyant sur les résultats obtenus plus haut on constate que `notre application` est beaucoup plus rapide mais que `Todolistme` possède plus de fonctionnalités.
+En nous appuyant sur les résultats obtenus plus haut on constate que `notre application` est beaucoup plus rapide, mais que `Todolistme` possède plus de fonctionnalités.
 
-Pour la concurrencer il nous faudrait la mettre en ligne avec les bugs corrigés et les optimisations apportées.
+Pour commencer il nous faudrait la mettre en ligne avec les bugs corrigés et les optimisations apportées.
 
-Tout en gardant l'aspect visuel d'origine ainsi que sa réactivité, implémenter les fonctions de création de compte utilisateur, de liste et de catégorie seront un bon début.
+Tout en gardant l'aspect visuel d'origine ainsi que sa réactivité, implémenter les fonctions de création de compte utilisateur, de liste et de catégorie seront un bon début pour concurrencer `Todolistme`.
