@@ -1,4 +1,4 @@
-# Comparaison de notre application avec celle d'un concurrent [todolistme](http://todolistme.net/).
+# Comparaison de `notre application` avec celle d'un concurrent [todolistme](http://todolistme.net/).
 
 Les graphiques et les commentaires suivants comparent les performances des deux applications.
 
@@ -12,17 +12,17 @@ On voit très clairement que l'application concurrente est beaucoup plus lourde 
 
 ![vitesse des fichiers js 2](https://user-images.githubusercontent.com/22304958/60038381-76a03000-96b4-11e9-815a-7309b2aa62a3.PNG)
 
-Sur ce graphique on constate que le temps de chargement des fichiers JavaScript de notre application ne met que quelques millisecondes à charger.
+Sur ce graphique on constate que le temps de chargement des fichiers JavaScript de `notre application` ne met que quelques millisecondes à charger.
 
 ## Diagramme des différentes étapes de chargement
 
 ![temps de chargement](https://user-images.githubusercontent.com/22304958/60010782-c9f48d00-9678-11e9-9859-06efb56070dd.PNG)
 
-Sur celui-ci on voit clairement que notre application est plus légère (11 requêtes contre 112) et que le temps de chargement complet est environ 4 fois plus rapide que le concurrent. 
+Sur celui-ci on voit clairement que `notre application` est plus légère (11 requêtes contre 112) et que le temps de chargement complet est environ 4 fois plus rapide que le concurrent. 
 
 ## Rapport de performance de google
 
-* Notre application (mise en ligne pour les besoins du test).
+* `Notre application` (mise en ligne pour les besoins du test).
 
 ![Projet en ligne](https://user-images.githubusercontent.com/22304958/60015277-5d32c000-9683-11e9-9333-bd4f918a6d70.PNG)
 
@@ -38,7 +38,7 @@ Cela est notamment dû à une erreur `404` et aux différentes `requêtes` qui r
 
 ## Rapport de performance GTmetrix
 
-* Notre application (mise en ligne pour les besoins du test).
+* `Notre application` (mise en ligne pour les besoins du test).
 
 ![GTmetrix Notre application](https://user-images.githubusercontent.com/22304958/60017388-e8fb1b00-9688-11e9-87e0-eafd68c8fbb6.PNG)
 
@@ -60,7 +60,17 @@ Voici un autre test effectué cette fois-ci avec [GTmetrix](https://gtmetrix.com
 | Trier les todos dans un ordre choisi  | `Non` | Oui | `Todolistme` permets par exemple de trier les todos par ordre alphabétique |
 | Créer une liste | `Non` | Oui | `Todolistme` permet de classer les todos dans des listes |
 | Créer une catégorie | `Non` | Oui | `Todolistme` permet de classer les listes dans des catégories |
+| Assigner une date | `Non` | Oui | `Todolistme` permet d'ajouter une date à un todo |
 | Fonctionnalité d'impression des todos | `Non` | Oui | `Todolistme` propose un bouton d'impression |
 | Création d'un compte | `Non` | Oui | Il est possible de créer un compte sur `Todolistme` pour conserver les todos   |
 | Séparation des todos complétés de ceux en cours | `Non` | Oui | `Notre application` se contente de changer le style du todo complété tandis que `Todolistme` le déplace dans un espace dédié |
 | Sécurité du site | `Inconnu` | `Non` | Pas de https pour `Todolistme` |
+| Publicité | `Non` | Oui | `Todolistme` intègre de la publicité |
+
+## Conclusion
+
+En nous appuyant sur les résultats obtenus plus haut on constate que `notre application` est beaucoup plus rapide mais que `Todolistme` possède plus de fonctionnalités.
+
+Pour la concurrencer il nous faudrait la mettre en ligne avec les bugs corrigés et les optimisations apportées.
+
+Tout en gardant l'aspect visuel d'origine ainsi que sa réactivité, implémenter les fonctions de création de compte utilisateur, de liste et de catégorie seront un bon début.
