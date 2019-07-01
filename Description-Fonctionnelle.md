@@ -106,7 +106,7 @@ Tous les todos sont maintenant validés :
 
 ***
 
-### Réactiver tous les todo
+### Réactiver tous les todos
 
 Si tous les todos sont validés `Cliquez` sur la flèche à gauche du champ de saisie pour réactiver tous les todos :
 
