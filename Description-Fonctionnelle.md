@@ -48,7 +48,7 @@ Modifiez le titre puis cliquer sur `Entrée` pour valider le changement :
 
 `Survolez` le todo que vous souhaitez supprimer, une croix rouge apparaît :
 
-<img src="https://user-images.githubusercontent.com/22304958/60434950-a09fa800-9c08-11e9-98c6-4fd2dd8e7fe9.PNG" width="615">
+<img src="https://user-images.githubusercontent.com/22304958/60456939-0ad14080-9c3b-11e9-8111-324d8fd7638c.png" width="615">
 
 `Cliquez` sur la croix rouge pour supprimer le todo :
 
@@ -60,7 +60,7 @@ Modifiez le titre puis cliquer sur `Entrée` pour valider le changement :
 
 Pour valider un todo, `cliquez` sur le cercle à gauche du todo :
 
-<img src="https://user-images.githubusercontent.com/22304958/60434949-a09fa800-9c08-11e9-8f23-68390bc28e45.PNG" width="615">
+<img src="https://user-images.githubusercontent.com/22304958/60457072-64396f80-9c3b-11e9-8b60-84671d91070e.PNG" width="615">
 
 Le todo est alors validé et prend le statut `Completed` :
 
@@ -72,21 +72,21 @@ Le todo est alors validé et prend le statut `Completed` :
 
 Le filtre `All` est sélectionné par défaut et affiche tous les todos :
 
-<img src="https://user-images.githubusercontent.com/22304958/60435879-fa08d680-9c0a-11e9-9121-af76944258a0.PNG" width="615">
+<img src="https://user-images.githubusercontent.com/22304958/60457272-e5910200-9c3b-11e9-8c2f-05630b4212e8.PNG" width="615">
 
 Le filtre `Active` affiche les todos en cours :
 
-<img src="https://user-images.githubusercontent.com/22304958/60437009-a481f900-9c0d-11e9-9bf3-72f8e88f1c5b.PNG" width="615">
+<img src="https://user-images.githubusercontent.com/22304958/60457326-09544800-9c3c-11e9-9b9c-852ff65cb370.PNG" width="615">
 
 Le filtre `Completed` affiche les todos validés :
 
-<img src="https://user-images.githubusercontent.com/22304958/60437008-a3e96280-9c0d-11e9-8242-162ce2ca050e.PNG" width="615">
+<img src="https://user-images.githubusercontent.com/22304958/60457376-28eb7080-9c3c-11e9-8464-564bd32d5036.PNG" width="615">
 
 ### Effacer tous les todos validés
 
-Cliquez sur le bouton ` Clear completed` pour effacer tous les todos validés :
+Cliquez sur le bouton ` Clear completed` pour effacer tous les todos validés : 
 
-<img src="https://user-images.githubusercontent.com/22304958/60438539-30495480-9c11-11e9-8fd4-6b2ef776fa42.PNG" width="615">
+<img src="https://user-images.githubusercontent.com/22304958/60458515-1a528880-9c3f-11e9-9e93-29dac9aeac71.PNG" width="615">
 
 Les todos validés sont effacés, il ne reste que les todos non validés :
 
@@ -98,7 +98,7 @@ Les todos validés sont effacés, il ne reste que les todos non validés :
 
 `Cliquez` sur la flèche à gauche du champ de saisie pour valider tous les todos :  
 
-<img src="https://user-images.githubusercontent.com/22304958/60438939-165c4180-9c12-11e9-9e76-86061067ec27.PNG" width="615">
+<img src="https://user-images.githubusercontent.com/22304958/60457543-94354280-9c3c-11e9-8c68-7a8e11ca11e9.PNG" width="615">
 
 Tous les todos sont maintenant validés : 
 
@@ -110,7 +110,7 @@ Tous les todos sont maintenant validés :
 
 Si tous les todos sont validés `Cliquez` sur la flèche à gauche du champ de saisie pour réactiver tous les todos :
 
-<img src="https://user-images.githubusercontent.com/22304958/60438937-165c4180-9c12-11e9-96e2-0655376659e5.PNG" width="615">
+<img src="https://user-images.githubusercontent.com/22304958/60458609-5a197000-9c3f-11e9-8a2d-2edfd12f3495.PNG" width="615">
 
 Tous les todos sont maintenant réactiver : 
 
