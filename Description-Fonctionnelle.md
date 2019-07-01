@@ -10,6 +10,7 @@ En ouvrant l'application, vous arrivez sur cette page.
 
 <img src="https://user-images.githubusercontent.com/22304958/60431968-59fa7f80-9c01-11e9-882a-c234ef3fd6bd.PNG" width="615">
 
+***
 
 ### Ajouter un ou plusieurs todos
 
@@ -40,7 +41,6 @@ Ajoutez autant de todos que vous le souhaitez pour ne rien oublier !
 Modifiez le titre puis cliquer sur `Entrée` pour valider le changement :
 
 <img src="https://user-images.githubusercontent.com/22304958/60434777-3dae1100-9c08-11e9-8701-991d406242e5.PNG" width="615">
-
 
 ***
 
@@ -81,6 +81,8 @@ Le filtre `Active` affiche les todos en cours :
 Le filtre `Completed` affiche les todos validés :
 
 <img src="https://user-images.githubusercontent.com/22304958/60457376-28eb7080-9c3c-11e9-8464-564bd32d5036.PNG" width="615">
+
+***
 
 ### Effacer tous les todos validés
 
