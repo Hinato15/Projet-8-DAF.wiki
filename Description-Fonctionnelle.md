@@ -91,3 +91,27 @@ Cliquez sur le bouton ` Clear completed` pour effacer tous les todos validés :
 Les todos validés sont effacés, il ne reste que les todos non validés :
 
 <img src="https://user-images.githubusercontent.com/22304958/60438659-88805680-9c11-11e9-8520-2458b89a7cce.PNG" width="615">
+
+***
+
+### Valider tous les todos
+
+`Cliquez` sur la flèche à gauche du champ de saisie pour valider tous les todos :  
+
+<img src="https://user-images.githubusercontent.com/22304958/60438939-165c4180-9c12-11e9-9e76-86061067ec27.PNG" width="615">
+
+Tous les todos sont maintenant validés : 
+
+<img src="https://user-images.githubusercontent.com/22304958/60438937-165c4180-9c12-11e9-96e2-0655376659e5.PNG" width="615">
+
+***
+
+### Réactiver tous les todo
+
+Si tous les todos sont validés `Cliquez` sur la flèche à gauche du champ de saisie pour réactiver tous les todos :
+
+<img src="https://user-images.githubusercontent.com/22304958/60438937-165c4180-9c12-11e9-96e2-0655376659e5.PNG" width="615">
+
+Tous les todos sont maintenant réactiver : 
+
+<img src="https://user-images.githubusercontent.com/22304958/60438939-165c4180-9c12-11e9-9e76-86061067ec27.PNG" width="615">
