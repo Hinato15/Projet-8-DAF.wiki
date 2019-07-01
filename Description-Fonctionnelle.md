@@ -114,6 +114,6 @@ Si tous les todos sont validés `Cliquez` sur la flèche à gauche du champ de s
 
 <img src="https://user-images.githubusercontent.com/22304958/60458609-5a197000-9c3f-11e9-8a2d-2edfd12f3495.PNG" width="615">
 
-Tous les todos sont maintenant réactiver : 
+Tous les todos sont maintenant réactivés : 
 
 <img src="https://user-images.githubusercontent.com/22304958/60438939-165c4180-9c12-11e9-9e76-86061067ec27.PNG" width="615">
