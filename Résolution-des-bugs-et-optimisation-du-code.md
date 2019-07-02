@@ -40,9 +40,13 @@ Il était aussi possible d'optimiser certaines parties du code pour ainsi rendre
 
 * La même boucle `for` était utilisée dans le fichier `store.js` pour parcourir deux conditions.
 
-J'ai donc supprimé l'une d'entre elles, une seule suffit pour les deux traitements. Cela améliore la performance car l'on ne rentre plus que dans une seule boucle au lieu de deux.
+J'ai donc supprimé l'une d'entre elles, une seule suffit pour les deux conditions. Cela améliore la performance de notre application puisque l'on ne rentre que dans une seule boucle.
 
 ![Boucle modifier 1](https://user-images.githubusercontent.com/22304958/60002954-fa80fa80-9669-11e9-90a6-88f2f798b7ce.PNG)
+
+Il est possible de faire encore mieux. Les deux conditions ne sont pas nécessaires, une seule suffit pour obtenir le même résultat.
+
+![suppression du if](https://user-images.githubusercontent.com/22304958/60513368-5f29fe00-9cd7-11e9-8af1-2d39a53157f6.PNG)
 
 ***
 
