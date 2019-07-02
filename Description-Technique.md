@@ -60,3 +60,25 @@ Le **contrôleur** est positionné entre le **modèle** et la **vue** et permet 
 
 ### helpers.js
 
+Ce fichier est comme un framework sauf qu'il est beaucoup plus léger puis qu'il ne possède que quelques fonctions.
+
+* `qs` récupère un élément en utilisant un sélecteur css.
+* `qsa` récupère tous les éléments en utilisant un sélecteur css.
+* `$on` ajoute un addEventListener à un élément existant.
+* `$delegate` ajoute un gestionnaire d’événement à tous les éléments sélectionnés existant et/ou créer.
+* `$parent` trouve le parent d'un élément en utilisant son tag.
+* `forEach` permet de boucler sur plusieurs éléments sélectionnés.
+
+***
+
+### model.js
+
+Ce fichier est le modèle de notre application.
+
+* `Model` s'occupe de créé une nouvelle instance du modèle.
+* `create` s'occupe de créé un nouveau modèle.
+* `read` cherche et retourne un modèle dans le storage.
+* `update` met à jour un modèle en lui attribuant un ID.
+* `remove` supprime un modèle du storage.
+* `removeAll` supprime toutes les données du storage.
+* `getCount` retourne le nombre total de todos.
