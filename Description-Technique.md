@@ -39,22 +39,22 @@ C'est ici que `notre application` de todos est initialisée.
 
 Le **contrôleur** est positionné entre le **modèle** et la **vue** et permet de modifier cette dernière en fonction des données. 
 
-* `Controller`: Crée le lien entre le **modèle** et la **vue** ( _param_: model, view ).
-* `setView` : Charge et initialise la `vue` ( _param_: locationHash).
+* `Controller`: Crée le lien entre le **modèle** et la **vue**.
+* `setView` : Charge et initialise la `vue`.
 * `showAll` : Affiche tous les todos.
 * `showActive` : Affiche les todos actifs.
 * `showCompleted` : Affiche les todos complétés.
-* `addItem` : Se charge d'ajouter un todo ( _param_: title).
-* `editItem` : Lance la modification d'un todo ( _param_: id).
-* `editItemSave` : Enregistrer la modification d'un todo ( _param_: id, title).
-* `editItemCancel` : Annule la modification d'un todo ( _param_: id).
-* `removeItem` : Supprime un todo du `DOM` et du `Storage` ( _param_: id).
+* `addItem` : Se charge d'ajouter un todo.
+* `editItem` : Lance la modification d'un todo.
+* `editItemSave` : Enregistrer la modification d'un todo.
+* `editItemCancel` : Annule la modification d'un todo.
+* `removeItem` : Supprime un todo du `DOM` et du `Storage`.
 * `removeCompletedItems` : Supprime tous les todos complétés du `DOM` et du `Storage`.
-* `toggleComplete` : Coche ou décoche un todo ( _param_: id, completed, silent).
-* `toggleAll` : Coche ou décoche tous les todos ( _param_: completed).
+* `toggleComplete` : Coche ou décoche un todo.
+* `toggleAll` : Coche ou décoche tous les todos.
 * `_updateCount` : Met à jour le nombre de todos.
-* `_filter` : Filtre les todos selon leur statut ( _param_: force).
-* `_updateFilterState` : Mets à jour le statut des todos selon le filtre choisi ( _param_: currentPage).
+* `_filter` : Filtre les todos selon leur statut.
+* `_updateFilterState` : Mets à jour le statut des todos selon le filtre choisi.
 
 ***
 
@@ -82,3 +82,27 @@ Ce fichier est le modèle de notre application.
 * `remove` supprime un modèle du storage.
 * `removeAll` supprime toutes les données du storage.
 * `getCount` retourne le nombre total de todos.
+
+***
+
+### store.js
+
+Il se charge de créer un nouvel objet de stockage côté client.
+
+* `Store` créé une base dans le **LocalStorage**.
+* `find` trouve un élément en fonction d'une requête.
+* `findAll` récupère tous les éléments.
+* `save` sauvegarde un élément.
+* `remove` supprime un élément.
+* `drop` supprime tous les éléments.
+
+***
+
+### template.js
+
+Il est utilisé par la **vue** pour générer l'affichage.
+
+* `Template` définit les valeurs par défaut.
+* `show` ajoute le(s) todo(s).
+* `itemCounter` affiche un compteur du nombre de todos.
+* `clearCompletedButton` ajoute le bouton **Clear completed**.
