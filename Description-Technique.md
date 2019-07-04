@@ -48,8 +48,8 @@ Le **contrôleur** est positionné entre le **modèle** et la **vue** et permet 
 * `editItem` : Lance la modification d'un todo.
 * `editItemSave` : Enregistrer la modification d'un todo.
 * `editItemCancel` : Annule la modification d'un todo.
-* `removeItem` : Supprime un todo du **DOM **et du **Storage**.
-* `removeCompletedItems` : Supprime tous les todos complétés du `DOM` et du **Storage**.
+* `removeItem` : Supprime un todo du **DOM** et du **Storage**.
+* `removeCompletedItems` : Supprime tous les todos complétés du **DOM** et du **Storage**.
 * `toggleComplete` : Coche ou décoche un todo.
 * `toggleAll` : Coche ou décoche tous les todos.
 * `_updateCount` : Met à jour le nombre de todos.
@@ -106,3 +106,21 @@ Il est utilisé par la **vue** pour générer l'affichage.
 * `show` ajoute le(s) todo(s).
 * `itemCounter` affiche un compteur du nombre de todos.
 * `clearCompletedButton` ajoute le bouton **Clear completed**.
+
+***
+
+### view.js
+
+Il s'occupe de l'affichage de `notre application`.
+
+* `View` résume complètement le DOM du navigateur.
+* `_removeItem` surprime un todo.
+* `_clearCompletedButton` affiche ou masque le bouton **Clear completed**.
+* `_setFilter ` ajoute une classe au filtre sélectionné.
+* `_elementComplete` ajoute un style à un todo validé ou le supprime.
+* `_editItem` gère le style lors de la modification d'un todo.
+* `_editItemDone` restaure le style par défaut après la modification.
+* `_itemId` récupère l'ID d'un todo.
+* `_bindItemEditDone` restaure le style par défaut lors de la perte du **focus**.
+* `_bindItemEditCancel ` restaure le style par défaut lorsque la modification est annulée.
+* `bind` ajoute des événements. 
