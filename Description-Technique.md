@@ -40,7 +40,7 @@ C'est ici que `notre application` de todos est initialisée.
 Le **contrôleur** est positionné entre le **modèle** et la **vue** et permet de modifier cette dernière en fonction des données. 
 
 * `Controller`: Crée le lien entre le **modèle** et la **vue**.
-* `setView` : Charge et initialise la `vue`.
+* `setView` : Charge et initialise la **vue**.
 * `showAll` : Affiche tous les todos.
 * `showActive` : Affiche les todos actifs.
 * `showCompleted` : Affiche les todos complétés.
@@ -48,8 +48,8 @@ Le **contrôleur** est positionné entre le **modèle** et la **vue** et permet 
 * `editItem` : Lance la modification d'un todo.
 * `editItemSave` : Enregistrer la modification d'un todo.
 * `editItemCancel` : Annule la modification d'un todo.
-* `removeItem` : Supprime un todo du `DOM` et du `Storage`.
-* `removeCompletedItems` : Supprime tous les todos complétés du `DOM` et du `Storage`.
+* `removeItem` : Supprime un todo du **DOM **et du **Storage**.
+* `removeCompletedItems` : Supprime tous les todos complétés du `DOM` et du **Storage**.
 * `toggleComplete` : Coche ou décoche un todo.
 * `toggleAll` : Coche ou décoche tous les todos.
 * `_updateCount` : Met à jour le nombre de todos.
